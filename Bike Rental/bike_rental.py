@@ -52,6 +52,6 @@ class Customer:
 shop = BikeRental()
 shop.displayStock()
 
-customer = Customer(4, "day", 2)
+customer = Customer(3, "day", 2)
 customer.rentBike()
 customer.returnBike()
